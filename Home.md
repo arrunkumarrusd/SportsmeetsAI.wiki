@@ -95,5 +95,4 @@ Neha Pandey | UI/UX design for feedback interface, grading visualization, and re
 <li>Subscription model for premium features</li>
 </ul>
 <hr />
-<p>Let me know if you'd like help formatting this into your GitHub repo’s Wiki sidebar or README file. I can also scaffold your Colab notebook or Streamlit app to match this structure.</p>
 <!--EndFragment --></BODY></HTML>
