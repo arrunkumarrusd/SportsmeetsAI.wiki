@@ -4,7 +4,7 @@ Welcome to the SportsmeetsAI wiki!
 <hr />
 <h1>🥋 Sports meets AI — Taekwondo Scoring &amp; Training System</h1>
 <h2>📘 Overview</h2>
-<p><strong>Sports meets AI</strong> is a computer vision–powered training and scoring system designed to evaluate taekwondo forms. By comparing student performance videos against instructor references, the system provides pose-based grading, feedback, and guidance. This democratizes martial arts training by enabling scalable, personalized coaching through AI.</p>
+<p><strong>Sports meets AI</strong> is a computer vision–powered training and scoring system designed to evaluate taekwondo forms. By comparing student performance videos against instructor references, the system provides pose-based grading, feedback, and guidance. This democratizes martial arts training by enabling scalable, personalized coaching through AI. By uploading instructor videos (or referencing YouTube forms) and student practice videos, the system will detect poses, compare movement sequences, grade performance, and offer actionable feedback. The goal is to democratize martial arts training with real-time, explainable AI guidance. Well this is just the tip of the iceberg, the same can be extended for an array of Sports/ team based events etc and potentially be embedded with some sort of edge device to address latency /a Virtual reality and Robotics too.</p>
 <hr />
 <h2>👥 Team Information</h2>
 <ul>
@@ -38,9 +38,9 @@ Welcome to the SportsmeetsAI wiki!
 <ul>
 <li><strong>Sources:</strong>
 <ul>
-<li>Instructor videos (YouTube)</li>
+<li>Instructor videos ([Youtube Sample dataset](https://www.youtube.com/watch?v=Ot-rBhiIUKs)) </li>
 <li>Student uploads</li>
-<li>Public datasets (e.g., UCF101, Human3.6M)</li>
+<li>Public datasets (e.g., [UCF101](https://www.crcv.ucf.edu/data/UCF101.php), Human3.6M)  </li>
 </ul>
 </li>
 <li><strong>Format:</strong> MP4 videos + extracted pose keypoints (JSON/CSV)</li>
@@ -81,9 +81,9 @@ Pose estimation and action recognition datasets have been widely used in researc
 
 Member | Role & Contributions
 -- | --
-Arunkumar Rajaganapathy | Team lead, pose extraction pipeline, PCA-based rotation correction, scoring logic
-Sunil Prasath | Dataset curation, video preprocessing, augmentation, and cloud integration
-Neha Pandey | UI/UX design for feedback interface, grading visualization, and report generation
+Arunkumar Rajaganapathy 
+Sunil Prasath 
+Neha Pandey 
 
 
 <hr />
