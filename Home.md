@@ -16,7 +16,7 @@ Welcome to the SportsmeetsAI wiki!
 <li>Neha Pandey</li>
 </ul>
 </li>
-<li><strong>GitHub Repository:</strong> <a href="https://github.com/group10-sports-meets-ai">https://github.com/group10-sports-meets-ai</a></li>
+<li><strong>GitHub Repository:</strong> <a href="https://github.com/arrunkumarrusd/SportsmeetsAI">https://github.com/arrunkumarrusd/SportsmeetsAI</a></li>
 <li><strong>Cloud Services Used:</strong>
 <ul>
 <li>Google Drive (video uploads and dataset sharing)</li>
