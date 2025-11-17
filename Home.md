@@ -1,6 +1,6 @@
 Welcome to the SportsmeetsAI wiki!
 
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Here’s a complete GitHub Wiki page draft for your project <strong>“Sports meets AI”</strong>, formatted in Markdown for easy upload:</p>
+<HTML><HEAD></HEAD><BODY><!--StartFragment -->
 <hr />
 <h1>🥋 Sports meets AI — Taekwondo Scoring &amp; Training System</h1>
 <h2>📘 Overview</h2>
@@ -79,8 +79,8 @@ Pose estimation and action recognition datasets have been widely used in researc
 <hr />
 <h2>🧑‍🔧 Team Responsibilities</h2>
 
-Member | Role & Contributions
--- | --
+Member 
+
 Arunkumar Rajaganapathy 
 Sunil Prasath 
 Neha Pandey 
