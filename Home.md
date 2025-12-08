@@ -39,7 +39,7 @@ Welcome to the SportsmeetsAI wiki!
 <li><strong>Sources:</strong>
 <ul>
 <li>Instructor videos ([Youtube Sample dataset](https://www.youtube.com/watch?v=Ot-rBhiIUKs)) </li>
-<li>Student uploads</li>
+<li>Student uploads([Youtube Sample dataset](https://www.youtube.com/watch?v=H0YYmRNJYa8))</li>
 <li>Public datasets (e.g., [UCF101](https://www.crcv.ucf.edu/data/UCF101.php), Human3.6M)  </li>
 </ul>
 </li>
